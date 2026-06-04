@@ -1,0 +1,71 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "Dim_table_dataflow",
+  "queryGroups": [],
+  "documentLocale": "en-US",
+  "queriesMetadata": {
+    "CCS_2025_Synthetic_StarSchema xlsx (2)": {
+      "queryId": "1825bba4-6359-4a3b-a543-28cc8b95b10e",
+      "queryName": "CCS_2025_Synthetic_StarSchema xlsx (2)",
+      "loadEnabled": false
+    },
+    "dim_province": {
+      "queryId": "01596fa1-ae9f-4d17-ae2a-711c65990e78",
+      "queryName": "dim_province",
+      "loadEnabled": false
+    },
+    "dim_cancer_type": {
+      "queryId": "0fd358f7-3c16-4f0f-aab2-4c5b8220b7a0",
+      "queryName": "dim_cancer_type"
+    },
+    "dim_sex": {
+      "queryId": "21379397-4e4c-4447-85df-32a905fcc66a",
+      "queryName": "dim_sex",
+      "loadEnabled": false
+    },
+    "dim_age_group": {
+      "queryId": "11fb8b42-4c4f-4a9e-9952-6dd9cbebf403",
+      "queryName": "dim_age_group",
+      "loadEnabled": false
+    },
+    "dim_date": {
+      "queryId": "743a7a88-d116-4f62-8d3a-263b4faa4f3a",
+      "queryName": "dim_date",
+      "loadEnabled": false
+    },
+    "dim_date_DataDestination": {
+      "queryId": "f1493436-20e0-4ff4-893d-a05e0bca38c2",
+      "queryName": "dim_date_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "dim_age_group_DataDestination": {
+      "queryId": "314cdabc-d5c0-4748-8c70-0af61a76d05d",
+      "queryName": "dim_age_group_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "dim_sex_DataDestination": {
+      "queryId": "6c74439f-289a-4757-8dad-8734a13e0f50",
+      "queryName": "dim_sex_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "dim_province_DataDestination": {
+      "queryId": "b4b7a550-f2af-4ed9-8cc7-109159865c22",
+      "queryName": "dim_province_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "Lakehouse",
+      "kind": "Lakehouse",
+      "connectionId": "{\"ClusterId\":\"d1dfb71c-cbe3-4f5a-9af2-7a93d0269708\",\"DatasourceId\":\"ac8b3c62-5c47-4a54-a777-e2c8c85c87e3\"}"
+    }
+  ]
+}

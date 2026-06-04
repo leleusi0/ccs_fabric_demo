@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "CopyJob",
+    "displayName": "Dim_cancer_type_CopyJob"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a46cc9d1-7cd2-b047-407a-fd755f29e6a4"
+  }
+}

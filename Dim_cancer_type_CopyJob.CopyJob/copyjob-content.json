@@ -1,0 +1,72 @@
+{
+  "properties": {
+    "jobMode": "Batch",
+    "source": {
+      "type": "Excel",
+      "connectionSettings": {
+        "type": "Lakehouse",
+        "typeProperties": {
+          "workspaceId": "00000000-0000-0000-0000-000000000000",
+          "artifactId": "62531af4-8d01-99e5-4e88-6c31f971ffe3",
+          "rootFolder": "Files"
+        }
+      }
+    },
+    "destination": {
+      "type": "LakehouseTable",
+      "connectionSettings": {
+        "type": "Lakehouse",
+        "typeProperties": {
+          "workspaceId": "00000000-0000-0000-0000-000000000000",
+          "artifactId": "62531af4-8d01-99e5-4e88-6c31f971ffe3",
+          "rootFolder": "Tables"
+        }
+      }
+    },
+    "policy": {
+      "timeout": "0.12:00:00",
+      "retry": 0
+    }
+  },
+  "activities": [
+    {
+      "id": "d58d8d5b-e060-46c8-b4da-624e43c621f7",
+      "properties": {
+        "source": {
+          "datasetSettings": {
+            "sheetName": "dim_cancer_type",
+            "cellRange": "A3:D20",
+            "location": {
+              "type": "LakehouseLocation",
+              "fileName": "CCS_2025_Synthetic_StarSchema.xlsx"
+            },
+            "firstRowAsHeader": true
+          },
+          "storeSettings": {
+            "recursive": true,
+            "enablePartitionDiscovery": false
+          }
+        },
+        "destination": {
+          "partitionOption": "None",
+          "writeBehavior": "Overwrite",
+          "datasetSettings": {
+            "schema": "dbo",
+            "table": "dim_cancer_type"
+          },
+          "applyVOrder": false
+        },
+        "enableStaging": false,
+        "translator": {
+          "type": "TabularTranslator"
+        },
+        "typeConversionSettings": {
+          "typeConversion": {
+            "allowDataTruncation": true,
+            "treatBooleanAsNumber": false
+          }
+        }
+      }
+    }
+  ]
+}
